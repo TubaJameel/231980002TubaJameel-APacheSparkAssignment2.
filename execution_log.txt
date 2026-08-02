@@ -1,0 +1,58 @@
+APACHE SPARK ASSIGNMENT EXECUTION LOG
+
+Course: Big Data Analytics (DS-313)
+Assignment: Assignment 3 – Apache Spark
+Platform: Google Colab
+
+System Specifications
+
+Python Version: 3.12.13
+Apache Spark: 4.0.3
+Java Version: OpenJDK 17
+Operating System: Linux
+
+Dataset Information
+
+Dataset Name: NYC Yellow Taxi Trip Dataset (January 2024)
+File Format: Parquet
+Total Records: 2,964,624
+Total Columns: 19
+
+Execution Summary
+
+Spark Session Initialized
+Dataset Loaded Successfully
+Dataset Schema Displayed
+Sample Records Displayed
+Exploratory Data Analysis Completed
+Data Cleaning Completed
+Spark Transformations Executed
+Spark SQL Queries Executed
+Window Functions Implemented
+Performance Optimization Completed
+Spark UI Analysis Completed
+
+Generated Output Files
+
+query1.csv
+query2.csv
+query3.csv
+query4.csv
+query5.csv
+query6.csv
+query7.csv
+query8.csv
+query9.csv
+query10.csv
+
+Performance Optimization
+
+Cache Applied: Yes
+Repartition Used: Yes
+Explain() Executed: Yes
+
+Execution Status
+
+Assignment executed successfully without critical errors.
+
+Execution Completed Successfully.
